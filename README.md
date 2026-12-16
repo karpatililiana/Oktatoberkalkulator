@@ -31,7 +31,7 @@ A program az Excel-fájl első munkalapját olvassa be. Az első sorban a követ
 
 A kimutatás a forrásfájl mappájába kerül:
 
-`Pedagogus_berkimutatas.xlsx`
+
 
 A fájlban szerepel az oktató neve, az osztály és csoport, a tantárgy, az órák száma, az időpontok és a fizetendő bruttó összeg.
 
