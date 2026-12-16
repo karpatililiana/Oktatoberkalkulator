@@ -29,8 +29,7 @@ A program az Excel-fájl első munkalapját olvassa be. Az első sorban a követ
 
 ## Kimeneti fájl
 
-A kimutatás a forrásfájl mappájába kerül:
-
+A kimutatás a forrásfájl mappájába kerül.
 
 
 A fájlban szerepel az oktató neve, az osztály és csoport, a tantárgy, az órák száma, az időpontok és a fizetendő bruttó összeg.
@@ -43,6 +42,6 @@ A fájlban szerepel az oktató neve, az osztály és csoport, a tantárgy, az ó
 4. Add meg a kért adatokat.
 5. Keresd meg a létrejött kimutatást a forrásfájl mappájában.
 
-## Megjegyzés
+## Igény
 
-A megadott kódrészlet vége hiányosnak tűnik, ezért a program javításra szorulhat, mielőtt lefordul és elindul.
+- 60MB RAM
